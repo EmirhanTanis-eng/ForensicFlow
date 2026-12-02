@@ -1,0 +1,32 @@
+# Local runtime data and sensitive files
+/data/
+/evidence/
+/reports/
+/logs/
+/output/
+*.sqlite*
+*.db
+.env
+.env.*
+*.pem
+*.key
+*.evtx
+*.E01
+*.e01
+*.raw
+*.dd
+*.dmp
+*.mem
+*.aff
+.DS_Store
+Thumbs.db
+
+# Build and test output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+node_modules/
+dist/
+.vite/

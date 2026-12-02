@@ -1,0 +1,5 @@
+# Optional Phase 4 analysis engines
+pytsk3>=20250729
+dissect.evidence>=3.13,<4
+volatility3>=2.26,<3
+yara-python>=4.5,<5
